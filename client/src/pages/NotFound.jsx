@@ -1,0 +1,2 @@
+import { Link } from "react-router-dom";
+export default function NotFound() { return <div className="container-page py-24 text-center"><h1 className="text-4xl font-black">Page not found</h1><Link className="mt-5 inline-block text-brand-700 underline" to="/">Return home</Link></div>; }
